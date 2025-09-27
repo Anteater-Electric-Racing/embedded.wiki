@@ -1,5 +1,3 @@
-Welcome to the Anteater Electric embedded wiki!
-
-This wiki is a resource which briefly covers the structure of our code stack on KZ.
+Welcome! This wiki is a resource which briefly covers the structure of the embedded stack running on Kilozott.
 
 Please read through all wiki pages and reach out with any questions!
